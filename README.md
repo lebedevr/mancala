@@ -11,5 +11,5 @@ frontend running on http://localhost:3000/
 backend  running on http://localhost:8080/
 ```
 
-To simulate multiple players you can open one simple Chrome tab, one Incognito Chrome tab and one Guest Chrome tab.
-Open multiple simple Chrome tabs will behave like a same single user.
+To simulate multiple players, you can open one regular Chrome tab and one Incognito Chrome tab.
+Opening multiple regular Chrome tabs will make them behave as a single user.
